@@ -11,6 +11,9 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   metadataBase: new URL("https://aexonai.com"),
   applicationName: "Aexon AI",
+  other: {
+    "business-profile-verification": "-cPQS3kat9EtXrsBOrLqZR6yLEp935Av2UuPmTtOYss",
+  },
   title: {
     default: "Aexon AI Agency | Intelligent Business Systems",
     template: "%s | Aexon AI Agency",
